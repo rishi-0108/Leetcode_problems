@@ -448,6 +448,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [0301-remove-invalid-parentheses](https://github.com/rishi-0108/Leetcode_problems/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/rishi-0108/Leetcode_problems/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishi-0108/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/rishi-0108/Leetcode_problems/tree/master/1267-count-servers-that-communicate) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/rishi-0108/Leetcode_problems/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rishi-0108/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -527,6 +528,7 @@ It is a **record of the learning process** — including the problems I solve, t
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/rishi-0108/Leetcode_problems/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishi-0108/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/rishi-0108/Leetcode_problems/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rishi-0108/Leetcode_problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rishi-0108/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -539,6 +541,7 @@ It is a **record of the learning process** — including the problems I solve, t
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishi-0108/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rishi-0108/Leetcode_problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -557,4 +560,12 @@ It is a **record of the learning process** — including the problems I solve, t
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/rishi-0108/Leetcode_problems/tree/master/1352-product-of-the-last-k-numbers) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishi-0108/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishi-0108/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
