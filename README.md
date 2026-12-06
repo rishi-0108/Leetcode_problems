@@ -89,6 +89,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rishi-0108/Leetcode_problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/rishi-0108/Leetcode_problems/tree/master/0507-perfect-number) |
 | [0836-rectangle-overlap](https://github.com/rishi-0108/Leetcode_problems/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/rishi-0108/Leetcode_problems/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/rishi-0108/Leetcode_problems/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1510-stone-game-iv](https://github.com/rishi-0108/Leetcode_problems/tree/master/1510-stone-game-iv) |
@@ -284,6 +285,7 @@ It is a **record of the learning process** — including the problems I solve, t
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rishi-0108/Leetcode_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rishi-0108/Leetcode_problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rishi-0108/Leetcode_problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -295,11 +297,13 @@ It is a **record of the learning process** — including the problems I solve, t
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/rishi-0108/Leetcode_problems/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/rishi-0108/Leetcode_problems/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/rishi-0108/Leetcode_problems/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 ## String
 |  |
@@ -583,4 +587,20 @@ It is a **record of the learning process** — including the problems I solve, t
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/rishi-0108/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
