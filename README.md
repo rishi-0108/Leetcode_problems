@@ -181,6 +181,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [2029-stone-game-ix](https://github.com/rishi-0108/Leetcode_problems/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rishi-0108/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rishi-0108/Leetcode_problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/rishi-0108/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rishi-0108/Leetcode_problems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rishi-0108/Leetcode_problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rishi-0108/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -530,6 +531,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [1202-smallest-string-with-swaps](https://github.com/rishi-0108/Leetcode_problems/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishi-0108/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/rishi-0108/Leetcode_problems/tree/master/1267-count-servers-that-communicate) |
+| [2097-valid-arrangement-of-pairs](https://github.com/rishi-0108/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/rishi-0108/Leetcode_problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/rishi-0108/Leetcode_problems/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/rishi-0108/Leetcode_problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -542,6 +544,7 @@ It is a **record of the learning process** — including the problems I solve, t
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishi-0108/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/rishi-0108/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rishi-0108/Leetcode_problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -568,4 +571,16 @@ It is a **record of the learning process** — including the problems I solve, t
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/rishi-0108/Leetcode_problems/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rishi-0108/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rishi-0108/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/rishi-0108/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
