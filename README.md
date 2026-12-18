@@ -128,6 +128,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/rishi-0108/Leetcode_problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/rishi-0108/Leetcode_problems/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/rishi-0108/Leetcode_problems/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rishi-0108/Leetcode_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3665-twisted-mirror-path-count](https://github.com/rishi-0108/Leetcode_problems/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/rishi-0108/Leetcode_problems/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/rishi-0108/Leetcode_problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -198,6 +199,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [3331-find-subtree-sizes-after-changes](https://github.com/rishi-0108/Leetcode_problems/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/rishi-0108/Leetcode_problems/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/rishi-0108/Leetcode_problems/tree/master/3471-find-the-largest-almost-missing-integer) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rishi-0108/Leetcode_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3525-find-x-value-of-array-ii](https://github.com/rishi-0108/Leetcode_problems/tree/master/3525-find-x-value-of-array-ii) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/rishi-0108/Leetcode_problems/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/rishi-0108/Leetcode_problems/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -374,6 +376,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rishi-0108/Leetcode_problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rishi-0108/Leetcode_problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1872-stone-game-viii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1872-stone-game-viii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rishi-0108/Leetcode_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/rishi-0108/Leetcode_problems/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/rishi-0108/Leetcode_problems/tree/master/3904-smallest-stable-index-ii) |
 ## Recursion
@@ -609,4 +612,8 @@ It is a **record of the learning process** — including the problems I solve, t
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rishi-0108/Leetcode_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
