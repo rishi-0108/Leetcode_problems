@@ -182,6 +182,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rishi-0108/Leetcode_problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/rishi-0108/Leetcode_problems/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1872-stone-game-viii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1872-stone-game-viii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rishi-0108/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2029-stone-game-ix](https://github.com/rishi-0108/Leetcode_problems/tree/master/2029-stone-game-ix) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rishi-0108/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rishi-0108/Leetcode_problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -333,6 +334,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rishi-0108/Leetcode_problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rishi-0108/Leetcode_problems/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1927-sum-game](https://github.com/rishi-0108/Leetcode_problems/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rishi-0108/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rishi-0108/Leetcode_problems/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rishi-0108/Leetcode_problems/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/rishi-0108/Leetcode_problems/tree/master/2409-count-days-spent-together) |
@@ -414,6 +416,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [0344-reverse-string](https://github.com/rishi-0108/Leetcode_problems/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/rishi-0108/Leetcode_problems/tree/master/0876-middle-of-the-linked-list) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rishi-0108/Leetcode_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/rishi-0108/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/rishi-0108/Leetcode_problems/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/rishi-0108/Leetcode_problems/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/rishi-0108/Leetcode_problems/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
