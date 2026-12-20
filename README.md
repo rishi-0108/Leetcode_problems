@@ -187,6 +187,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [2089-find-target-indices-after-sorting-array](https://github.com/rishi-0108/Leetcode_problems/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/rishi-0108/Leetcode_problems/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rishi-0108/Leetcode_problems/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/rishi-0108/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/rishi-0108/Leetcode_problems/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/rishi-0108/Leetcode_problems/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/rishi-0108/Leetcode_problems/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -459,6 +460,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/rishi-0108/Leetcode_problems/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/rishi-0108/Leetcode_problems/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rishi-0108/Leetcode_problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2104-sum-of-subarray-ranges](https://github.com/rishi-0108/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -619,4 +621,8 @@ It is a **record of the learning process** — including the problems I solve, t
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/rishi-0108/Leetcode_problems/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/rishi-0108/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
