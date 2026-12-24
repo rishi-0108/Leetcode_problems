@@ -86,6 +86,7 @@ It is a **record of the learning process** — including the problems I solve, t
 | [0007-reverse-integer](https://github.com/rishi-0108/Leetcode_problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/rishi-0108/Leetcode_problems/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/rishi-0108/Leetcode_problems/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/rishi-0108/Leetcode_problems/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rishi-0108/Leetcode_problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0507-perfect-number](https://github.com/rishi-0108/Leetcode_problems/tree/master/0507-perfect-number) |
 | [0836-rectangle-overlap](https://github.com/rishi-0108/Leetcode_problems/tree/master/0836-rectangle-overlap) |
@@ -625,4 +626,8 @@ It is a **record of the learning process** — including the problems I solve, t
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/rishi-0108/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rishi-0108/Leetcode_problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
