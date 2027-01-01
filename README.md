@@ -307,6 +307,7 @@ It is a **record of the learning process** — including the problems I solve, t
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/rishi-0108/Leetcode_problems/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/rishi-0108/Leetcode_problems/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rishi-0108/Leetcode_problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/rishi-0108/Leetcode_problems/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -649,4 +650,8 @@ It is a **record of the learning process** — including the problems I solve, t
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/rishi-0108/Leetcode_problems/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rishi-0108/Leetcode_problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
